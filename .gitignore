@@ -1,0 +1,18 @@
+# 排除本机运行产物和原始资料，保留清洗后的 TXT 手册与测试集。
+/chroma_db/
+/chroma_db_bge/
+/tickets/
+/data/**/*.pdf
+/data/reference/
+
+# Python 环境、测试缓存和本地配置
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+.env.*
+!.env.example

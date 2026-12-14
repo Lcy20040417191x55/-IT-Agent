@@ -1,0 +1,182 @@
+[
+  {
+    "id": "E01",
+    "query": "讲台电脑的 HDMI 线插好了，幕布上还写着‘无信号’，怎么办？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "无信号，HDMI 连接后没有画面"
+  },
+  {
+    "id": "E02",
+    "query": "我笔记本上已经打开课件了，怎么同学们看到的还是桌面壁纸？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "笔记本电脑有画面，投影仪无信号或不同屏"
+  },
+  {
+    "id": "E03",
+    "query": "讲课时不小心碰了遥控器，幕布一下全黑了，投影机还开着，怎么恢复？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "黑屏，不显示图像"
+  },
+  {
+    "id": "E04",
+    "query": "用 USB 线连电脑演示软件，投出来的鼠标箭头一闪一闪的，能调吗？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "USB Display 鼠标闪烁或画面异常"
+  },
+  {
+    "id": "E05",
+    "query": "刚把电脑的刷新率调高，教室投影就跳出‘不支持’，是哪里没设对？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "提示不支持，输入分辨率或频率不匹配"
+  },
+  {
+    "id": "E06",
+    "query": "老师刚放大了一道例题，现在投出来只剩中间那块，怎么回到整页？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "画面显示不全，只有部分图像"
+  },
+  {
+    "id": "E07",
+    "query": "投影机放在讲台侧边，投出来的课件左边高右边低，四个角怎么调正？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "画面歪斜，梯形失真，图像不是矩形"
+  },
+  {
+    "id": "E08",
+    "query": "用教室那根 VGA 线接电脑，白底的 PPT 上一直有一道道横纹在跑，咋回事？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "画面有噪点、条纹或信号干扰"
+  },
+  {
+    "id": "E09",
+    "query": "投出来的板书照片像没对上焦，字的边缘都糊成一片，怎么调？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "图像模糊，文字看不清"
+  },
+  {
+    "id": "E10",
+    "query": "美术课放作品，电脑上颜色挺正常，一投到幕布上就偏黄，能调回来吗？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "画面太暗、太亮或颜色异常"
+  },
+  {
+    "id": "E11",
+    "query": "接 HDMI 放英语听力视频，画面在动，可全班都听不到对白，怎么回事？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "没有声音，HDMI 或 USB 投影无声"
+  },
+  {
+    "id": "E12",
+    "query": "用 PC Free 找小组作业，几个长文件名的后半截都没了，怎么分得清是哪一组的？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "PC Free 显示的文件名不完整或被改写"
+  },
+  {
+    "id": "E13",
+    "query": "早八来教室，按了好几次机身上的开关，投影仪一点动静都没有，先查哪儿？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "无法开机，按电源键没有反应"
+  },
+  {
+    "id": "E14",
+    "query": "让大家做了十几分钟练习，没人碰投影仪，它自己关了，是不是睡着了？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "投影机自动关机，灯泡意外熄灭"
+  },
+  {
+    "id": "E15",
+    "query": "机身上的键能用，可我拿遥控器对着投影机按了半天也没用，怎么回事？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "遥控器失灵，按键没有反应"
+  },
+  {
+    "id": "E16",
+    "query": "教室投影的开机口令想不起来了，现在屏幕上有个请求代码，接下来找谁处理？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "忘记开机密码或无法输入密码"
+  },
+  {
+    "id": "E17",
+    "query": "投影仪一开就提醒用来记时间的电池快没电了，这个要找谁处理？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "提示保存时间的电池电量偏低"
+  },
+  {
+    "id": "E18",
+    "query": "我用 Mac 做答辩，怎么让大屏跟我自己电脑上显示的内容一模一样？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "笔记本电脑有画面，投影仪无信号或不同屏"
+  },
+  {
+    "id": "E19",
+    "query": "上课投到一半灯就灭了，温度那盏灯亮着，状态灯还在闪，这是怎么了？",
+    "model": "EPSON-CB-X49",
+    "expected_chapter": "投影机自动关机，灯泡意外熄灭"
+  },
+  {
+    "id": "B01",
+    "query": "上一节课刚把投影关掉，我马上再开就开不起来了，要等一会儿吗？",
+    "model": "BENQ-MX560",
+    "expected_chapter": "无法开机，投影机打不开"
+  },
+  {
+    "id": "B02",
+    "query": "老师的电脑接上去了，投影也开着，可幕布上什么都没有，得检查哪些地方？",
+    "model": "BENQ-MX560",
+    "expected_chapter": "无图像，连接电脑后无信号"
+  },
+  {
+    "id": "B03",
+    "query": "讲台电脑和我的笔记本都插着线，现在放的是讲台电脑，怎么换成我的？",
+    "model": "BENQ-MX560",
+    "expected_chapter": "多台设备连接时切换输入信号源"
+  },
+  {
+    "id": "B04",
+    "query": "坐第一排都看不清投出来的公式，镜头旁边哪个圈是调焦的？",
+    "model": "BENQ-MX560",
+    "expected_chapter": "图像模糊，画面不清晰"
+  },
+  {
+    "id": "B05",
+    "query": "把投影仪前面垫高后，PPT 顶上那条边比底下长了一截，怎么调回来？",
+    "model": "BENQ-MX560",
+    "expected_chapter": "画面上宽下窄或上窄下宽，梯形失真"
+  },
+  {
+    "id": "B06",
+    "query": "讲台上的音箱线还插在 AUDIO OUT 里，怎么投影仪自己的喇叭就不响了？",
+    "model": "BENQ-MX560",
+    "expected_chapter": "内置扬声器没有声音"
+  },
+  {
+    "id": "B07",
+    "query": "我在阶梯教室最后一排用遥控器怎么按都不行，走到前排就好了，最远能隔多远？",
+    "model": "BENQ-MX560",
+    "expected_chapter": "遥控器失效，按键没反应"
+  },
+  {
+    "id": "B08",
+    "query": "开机要输的那串数字没人记得了，试了几次都说错，还能继续试吗？",
+    "model": "BENQ-MX560",
+    "expected_chapter": "忘记开机密码，提示密码不正确"
+  },
+  {
+    "id": "B09",
+    "query": "刚换到这间教室，投影连电都通不上似的，插座那边该看什么？",
+    "model": "BENQ-MX560",
+    "expected_chapter": "无法开机，投影机打不开"
+  },
+  {
+    "id": "B10",
+    "query": "每组上台换电脑都得手动选一遍，能让投影自己找哪个口有信号吗？",
+    "model": "BENQ-MX560",
+    "expected_chapter": "多台设备连接时切换输入信号源"
+  },
+  {
+    "id": "B11",
+    "query": "课代表说遥控器突然不听使唤了，站在讲台边按也不行，会不会是电池没电了？",
+    "model": "BENQ-MX560",
+    "expected_chapter": "遥控器失效，按键没反应"
+  }
+]

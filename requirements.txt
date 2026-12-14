@@ -1,0 +1,11 @@
+# 项目运行和测试直接使用的 Python 包；Ollama 服务与模型需单独准备。
+chromadb==1.5.9
+huggingface-hub==2.6.0
+numpy==2.5.5
+onnxruntime==1.32.0
+tokenizers==0.23.3
+langchain-core==1.8.4
+langchain-ollama==1.2.0
+langgraph==1.2.25
+langgraph-checkpoint==4.3.2
+pytest==9.2.0
